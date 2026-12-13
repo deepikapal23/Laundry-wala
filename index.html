@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laundry Wala | Premier Laundry Service</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #243044;
+      background: #f4f8fc;
+    }
+    header {
+      background: #087eaa;
+      color: white;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    header h1 { margin: 0; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+    section {
+      max-width: 1000px;
+      margin: 28px auto;
+      padding: 28px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0,0,0,.07);
+    }
+    h2 { color: #087eaa; margin-top: 0; }
+    .welcome { text-align: center; }
+    .welcome img {
+      width: min(100%, 650px);
+      height: 280px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-top: 12px;
+    }
+    ul, ol { padding-left: 24px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+    th, td { border: 1px solid #8da5b5; padding: 12px; }
+    th { background: #e5f4fa; }
+    form { display: grid; gap: 12px; }
+    label { font-weight: bold; }
+    input {
+      width: 100%;
+      padding: 11px;
+      border: 1px solid #aab8c4;
+      border-radius: 6px;
+      font: inherit;
+    }
+    button {
+      background: #087eaa;
+      color: white;
+      border: 0;
+      padding: 12px 20px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      width: fit-content;
+    }
+    button:hover { background: #066486; }
+    footer {
+      background: #17384a;
+      color: white;
+      text-align: center;
+      padding: 22px 10px;
+      margin-top: 35px;
+    }
+    @media (max-width: 600px) {
+      header { display: block; text-align: center; }
+      nav { margin-top: 12px; }
+      nav a { display: inline-block; margin: 5px; }
+      section { margin: 16px 10px; padding: 20px; }
+      .welcome img { height: 200px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Laundry Wala</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#prices">Price List</a>
+      <a href="#book">Book Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="welcome" id="about">
+      <h2>Welcome to Laundry Wala!</h2>
+      <p>
+        Laundry Wala is your trusted partner for fresh, clean and neatly cared-for clothes.
+        We provide convenient laundry services for busy individuals, families and students.
+        Our team handles every garment with care and attention.
+        From everyday washing to careful dry cleaning, we make laundry simple.
+        We use quality cleaning methods to help keep your clothes looking their best.
+        Our service is designed to save you time and effort.
+        Choose Laundry Wala for reliable service and a hassle-free experience.
+        Let us take care of your laundry while you focus on what matters most!
+      </p>
+      <img src="https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?auto=format&fit=crop&w=1200&q=80"
+           alt="Freshly washed laundry and neatly folded clothes">
+    </section>
+
+    <section id="services">
+      <h2>Our Services</h2>
+      <ul>
+        <li>Washing</li>
+        <li>Dry Cleaning</li>
+        <li>Ironing and Pressing</li>
+        <li>Folding and Packaging</li>
+        <li>Stain Removal</li>
+        <li>Express Laundry</li>
+      </ul>
+    </section>
+
+    <section id="prices">
+      <h2>Price List</h2>
+      <table>
+        <thead>
+          <tr><th>Service</th><th>Price (INR)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Washing (per kg)</td><td>₹80</td></tr>
+          <tr><td>Dry Cleaning (per item)</td><td>₹150</td></tr>
+          <tr><td>Ironing (per item)</td><td>₹20</td></tr>
+          <tr><td>Folding and Packaging (per kg)</td><td>₹40</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="book">
+      <h2>Book Now</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" placeholder="Enter your name" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </div>
+        <div>
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="Enter your phone number"
+                 pattern="[0-9+() -]{7,20}" required>
+        </div>
+        <button type="submit">Submit Booking</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Contact us: <a href="mailto:laundrymar.com" style="color:#ffffff;">laundrymar.com</a></p>
+    <p>&copy; 2026 Laundry Wala. All rights reserved.</p>
+  </footer>
+</body>
+</html>
